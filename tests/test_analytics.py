@@ -1,0 +1,39 @@
+from datetime import date, timedelta
+from pathlib import Path
+import unittest
+import xml.etree.ElementTree as ET
+
+from scripts.activity import chart, month_keys, streaks
+from scripts.gallery import update, PROJECTS
+
+
+class AnalyticsTests(unittest.TestCase):
+    def test_streak_break_and_missing_day(self):
+        days = [(date(2026, 1, i), n) for i, n in enumerate([1, 3, 0, 1], 1)]
+        self.assertEqual(streaks(days), (1, 2))
+        self.assertEqual(streaks(days[:-1]), (0, 2))
+        with self.assertRaises(ValueError):
+            streaks(days[::2])
+
+    def test_months_and_empty_activity(self):
+        self.assertEqual(month_keys(date(2026, 1, 5))[0], date(2025, 2, 1))
+        days = [(date(2025, 1, 1) + timedelta(days=i), 0) for i in range(365)]
+        ET.fromstring(chart(days, []))
+
+    def test_refresh_is_stable_and_preserves_other_sections(self):
+        source = "intro\n<!-- gallery -->\nold\n<!-- /gallery -->\nfooter"
+        repos = [dict(name=name, private=False, fork=False, language="Python",
+                      pushed_at="2026-01-01", archived=False, stargazers_count=5,
+                      forks_count=1) for name, *_ in PROJECTS]
+        repos[0]["private"] = True
+        result = update(source, repos)
+        self.assertEqual(result, update(result, repos))
+        self.assertNotIn(repos[0]["name"], result)
+        self.assertIn("1 fork<br>", result)
+        self.assertTrue(result.startswith("intro") and result.endswith("footer"))
+        with self.assertRaises(ValueError):
+            update("no gallery markers", repos)
+
+    def test_all_graphics(self):
+        for path in Path("assets").rglob("*.svg"):
+            ET.parse(path)

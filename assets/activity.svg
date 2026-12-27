@@ -1,0 +1,458 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="650" viewBox="0 0 1080 650">
+<title>Contribution activity and public repository history</title>
+<style>@media(prefers-color-scheme:light){rect:first-of-type[rx="18"],rect[rx="20"]{fill:#e9f3ff}text{fill:#102f52}rect[fill="#61e6de"],rect[fill="#60e3d9"]{fill:#118886}rect[fill="#294362"]{fill:#cbdff7}}</style>
+<rect width="1080" height="650" rx="20" fill="#0b1b32"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="36" y="44" font-size="22" fill="#66f3df" text-anchor="start">CONTRIBUTION ACTIVITY</text>
+<text x="1044" y="44" font-size="20" fill="#bdd6f3" text-anchor="end">28 Dec 2025 - 27 Dec 2026</text>
+<text x="36" y="101" font-size="42" fill="#ffffff" text-anchor="start">352</text>
+<text x="36" y="130" font-size="22" fill="#bdd6f3" text-anchor="start">contributions</text>
+<text x="381" y="101" font-size="42" fill="#ffffff" text-anchor="start">2</text>
+<text x="381" y="130" font-size="22" fill="#bdd6f3" text-anchor="start">day streak</text>
+<text x="726" y="101" font-size="42" fill="#ffffff" text-anchor="start">6</text>
+<text x="726" y="130" font-size="22" fill="#bdd6f3" text-anchor="start">best streak (days)</text>
+<g transform="translate(104 231)" fill="#243e61"><title>2025-12-28: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(94 241)" fill="#243e61"><title>2025-12-29: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(84 251)" fill="#243e61"><title>2025-12-30: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(74 261)" fill="#243e61"><title>2025-12-31: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(64 271)" fill="#243e61"><title>2026-01-01: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(54 281)" fill="#243e61"><title>2026-01-02: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(44 291)" fill="#243e61"><title>2026-01-03: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(121 232)" fill="#243e61"><title>2026-01-04: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(111 242)" fill="#243e61"><title>2026-01-05: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(101 252)" fill="#243e61"><title>2026-01-06: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(91 262)" fill="#243e61"><title>2026-01-07: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(81 272)" fill="#243e61"><title>2026-01-08: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(71 282)" fill="#243e61"><title>2026-01-09: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(61 292)" fill="#243e61"><title>2026-01-10: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(138 233)" fill="#243e61"><title>2026-01-11: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(128 243)" fill="#243e61"><title>2026-01-12: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(118 253)" fill="#243e61"><title>2026-01-13: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(108 263)" fill="#243e61"><title>2026-01-14: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(98 273)" fill="#243e61"><title>2026-01-15: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(88 283)" fill="#243e61"><title>2026-01-16: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(78 293)" fill="#243e61"><title>2026-01-17: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(155 234)" fill="#243e61"><title>2026-01-18: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(145 244)" fill="#243e61"><title>2026-01-19: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(135 254)" fill="#243e61"><title>2026-01-20: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(125 264)" fill="#243e61"><title>2026-01-21: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(115 274)" fill="#243e61"><title>2026-01-22: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(105 284)" fill="#243e61"><title>2026-01-23: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(95 294)" fill="#243e61"><title>2026-01-24: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(172 235)" fill="#243e61"><title>2026-01-25: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(162 245)" fill="#243e61"><title>2026-01-26: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(152 255)" fill="#243e61"><title>2026-01-27: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(142 265)" fill="#243e61"><title>2026-01-28: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(132 275)" fill="#243e61"><title>2026-01-29: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(122 285)" fill="#243e61"><title>2026-01-30: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(112 295)" fill="#243e61"><title>2026-01-31: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(189 236)" fill="#243e61"><title>2026-02-01: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(179 246)" fill="#243e61"><title>2026-02-02: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(169 256)" fill="#243e61"><title>2026-02-03: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(159 266)" fill="#243e61"><title>2026-02-04: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(149 276)" fill="#243e61"><title>2026-02-05: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(139 286)" fill="#243e61"><title>2026-02-06: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(129 296)" fill="#243e61"><title>2026-02-07: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(206 237)" fill="#243e61"><title>2026-02-08: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(196 247)" fill="#243e61"><title>2026-02-09: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(186 257)" fill="#243e61"><title>2026-02-10: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(176 267)" fill="#243e61"><title>2026-02-11: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(166 277)" fill="#243e61"><title>2026-02-12: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(156 287)" fill="#243e61"><title>2026-02-13: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(146 297)" fill="#243e61"><title>2026-02-14: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(223 238)" fill="#243e61"><title>2026-02-15: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(213 248)" fill="#243e61"><title>2026-02-16: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(203 258)" fill="#243e61"><title>2026-02-17: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(193 268)" fill="#243e61"><title>2026-02-18: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(183 260)" fill="#3066cc"><title>2026-02-19: 5</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v21l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v21l-8 8z"/></g>
+<g transform="translate(173 288)" fill="#243e61"><title>2026-02-20: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(163 298)" fill="#243e61"><title>2026-02-21: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(240 239)" fill="#243e61"><title>2026-02-22: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(230 249)" fill="#243e61"><title>2026-02-23: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(220 243)" fill="#3066cc"><title>2026-02-24: 4</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v19l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v19l-8 8z"/></g>
+<g transform="translate(210 269)" fill="#243e61"><title>2026-02-25: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(200 279)" fill="#243e61"><title>2026-02-26: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(190 281)" fill="#3066cc"><title>2026-02-27: 1</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v11l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v11l-8 8z"/></g>
+<g transform="translate(180 299)" fill="#243e61"><title>2026-02-28: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(257 240)" fill="#243e61"><title>2026-03-01: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(247 250)" fill="#243e61"><title>2026-03-02: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(237 260)" fill="#243e61"><title>2026-03-03: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(227 270)" fill="#243e61"><title>2026-03-04: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(217 280)" fill="#243e61"><title>2026-03-05: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(207 276)" fill="#3066cc"><title>2026-03-06: 3</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v17l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v17l-8 8z"/></g>
+<g transform="translate(197 300)" fill="#243e61"><title>2026-03-07: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(274 241)" fill="#243e61"><title>2026-03-08: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(264 251)" fill="#243e61"><title>2026-03-09: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(254 261)" fill="#243e61"><title>2026-03-10: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(244 271)" fill="#243e61"><title>2026-03-11: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(234 273)" fill="#3066cc"><title>2026-03-12: 1</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v11l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v11l-8 8z"/></g>
+<g transform="translate(224 267)" fill="#4a97ff"><title>2026-03-13: 9</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v27l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v27l-8 8z"/></g>
+<g transform="translate(214 301)" fill="#243e61"><title>2026-03-14: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(291 242)" fill="#243e61"><title>2026-03-15: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(281 252)" fill="#243e61"><title>2026-03-16: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(271 262)" fill="#243e61"><title>2026-03-17: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(261 272)" fill="#243e61"><title>2026-03-18: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(251 282)" fill="#243e61"><title>2026-03-19: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(241 292)" fill="#243e61"><title>2026-03-20: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(231 302)" fill="#243e61"><title>2026-03-21: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(308 243)" fill="#243e61"><title>2026-03-22: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(298 253)" fill="#243e61"><title>2026-03-23: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(288 263)" fill="#243e61"><title>2026-03-24: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(278 273)" fill="#243e61"><title>2026-03-25: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(268 269)" fill="#3066cc"><title>2026-03-26: 3</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v17l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v17l-8 8z"/></g>
+<g transform="translate(258 282)" fill="#3066cc"><title>2026-03-27: 2</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v14l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v14l-8 8z"/></g>
+<g transform="translate(248 289)" fill="#3066cc"><title>2026-03-28: 3</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v17l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v17l-8 8z"/></g>
+<g transform="translate(325 244)" fill="#243e61"><title>2026-03-29: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(315 254)" fill="#243e61"><title>2026-03-30: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(305 264)" fill="#243e61"><title>2026-03-31: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(295 263)" fill="#3066cc"><title>2026-04-01: 2</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v14l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v14l-8 8z"/></g>
+<g transform="translate(285 266)" fill="#3066cc"><title>2026-04-02: 5</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v21l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v21l-8 8z"/></g>
+<g transform="translate(275 294)" fill="#243e61"><title>2026-04-03: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(265 304)" fill="#243e61"><title>2026-04-04: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(342 245)" fill="#243e61"><title>2026-04-05: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(332 255)" fill="#243e61"><title>2026-04-06: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(322 265)" fill="#243e61"><title>2026-04-07: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(312 275)" fill="#243e61"><title>2026-04-08: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(302 285)" fill="#243e61"><title>2026-04-09: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(292 295)" fill="#243e61"><title>2026-04-10: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(282 305)" fill="#243e61"><title>2026-04-11: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(359 246)" fill="#243e61"><title>2026-04-12: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(349 256)" fill="#243e61"><title>2026-04-13: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(339 266)" fill="#243e61"><title>2026-04-14: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(329 276)" fill="#243e61"><title>2026-04-15: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(319 286)" fill="#243e61"><title>2026-04-16: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(309 296)" fill="#243e61"><title>2026-04-17: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(299 306)" fill="#243e61"><title>2026-04-18: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(376 247)" fill="#243e61"><title>2026-04-19: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(366 257)" fill="#243e61"><title>2026-04-20: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(356 267)" fill="#243e61"><title>2026-04-21: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(346 277)" fill="#243e61"><title>2026-04-22: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(336 241)" fill="#27d5d7"><title>2026-04-23: 34</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v49l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v49l-8 8z"/></g>
+<g transform="translate(326 273)" fill="#4a97ff"><title>2026-04-24: 9</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v27l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v27l-8 8z"/></g>
+<g transform="translate(316 307)" fill="#243e61"><title>2026-04-25: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(393 248)" fill="#243e61"><title>2026-04-26: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(383 258)" fill="#243e61"><title>2026-04-27: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(373 268)" fill="#243e61"><title>2026-04-28: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(363 278)" fill="#243e61"><title>2026-04-29: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(353 288)" fill="#243e61"><title>2026-04-30: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(343 272)" fill="#4a97ff"><title>2026-05-01: 11</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v29l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v29l-8 8z"/></g>
+<g transform="translate(333 290)" fill="#3066cc"><title>2026-05-02: 5</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v21l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v21l-8 8z"/></g>
+<g transform="translate(410 241)" fill="#3066cc"><title>2026-05-03: 1</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v11l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v11l-8 8z"/></g>
+<g transform="translate(400 259)" fill="#243e61"><title>2026-05-04: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(390 269)" fill="#243e61"><title>2026-05-05: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(380 263)" fill="#3066cc"><title>2026-05-06: 4</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v19l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v19l-8 8z"/></g>
+<g transform="translate(370 289)" fill="#243e61"><title>2026-05-07: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(360 299)" fill="#243e61"><title>2026-05-08: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(350 309)" fill="#243e61"><title>2026-05-09: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(427 250)" fill="#243e61"><title>2026-05-10: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(417 260)" fill="#243e61"><title>2026-05-11: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(407 270)" fill="#243e61"><title>2026-05-12: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(397 280)" fill="#243e61"><title>2026-05-13: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(387 290)" fill="#243e61"><title>2026-05-14: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(377 289)" fill="#3066cc"><title>2026-05-15: 2</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v14l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v14l-8 8z"/></g>
+<g transform="translate(367 310)" fill="#243e61"><title>2026-05-16: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(444 251)" fill="#243e61"><title>2026-05-17: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(434 261)" fill="#243e61"><title>2026-05-18: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(424 271)" fill="#243e61"><title>2026-05-19: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(414 281)" fill="#243e61"><title>2026-05-20: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(404 291)" fill="#243e61"><title>2026-05-21: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(394 301)" fill="#243e61"><title>2026-05-22: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(384 303)" fill="#3066cc"><title>2026-05-23: 1</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v11l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v11l-8 8z"/></g>
+<g transform="translate(461 244)" fill="#3066cc"><title>2026-05-24: 1</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v11l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v11l-8 8z"/></g>
+<g transform="translate(451 251)" fill="#3066cc"><title>2026-05-25: 2</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v14l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v14l-8 8z"/></g>
+<g transform="translate(441 272)" fill="#243e61"><title>2026-05-26: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(431 282)" fill="#243e61"><title>2026-05-27: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(421 292)" fill="#243e61"><title>2026-05-28: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(411 302)" fill="#243e61"><title>2026-05-29: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(401 312)" fill="#243e61"><title>2026-05-30: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(478 253)" fill="#243e61"><title>2026-05-31: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(468 263)" fill="#243e61"><title>2026-06-01: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(458 273)" fill="#243e61"><title>2026-06-02: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(448 283)" fill="#243e61"><title>2026-06-03: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(438 293)" fill="#243e61"><title>2026-06-04: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(428 303)" fill="#243e61"><title>2026-06-05: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(418 313)" fill="#243e61"><title>2026-06-06: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(495 254)" fill="#243e61"><title>2026-06-07: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(485 264)" fill="#243e61"><title>2026-06-08: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(475 274)" fill="#243e61"><title>2026-06-09: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(465 284)" fill="#243e61"><title>2026-06-10: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(455 286)" fill="#3066cc"><title>2026-06-11: 1</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v11l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v11l-8 8z"/></g>
+<g transform="translate(445 304)" fill="#243e61"><title>2026-06-12: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(435 314)" fill="#243e61"><title>2026-06-13: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(512 255)" fill="#243e61"><title>2026-06-14: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(502 265)" fill="#243e61"><title>2026-06-15: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(492 275)" fill="#243e61"><title>2026-06-16: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(482 285)" fill="#243e61"><title>2026-06-17: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(472 295)" fill="#243e61"><title>2026-06-18: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(462 305)" fill="#243e61"><title>2026-06-19: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(452 315)" fill="#243e61"><title>2026-06-20: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(529 256)" fill="#243e61"><title>2026-06-21: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(519 266)" fill="#243e61"><title>2026-06-22: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(509 276)" fill="#243e61"><title>2026-06-23: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(499 286)" fill="#243e61"><title>2026-06-24: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(489 296)" fill="#243e61"><title>2026-06-25: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(479 306)" fill="#243e61"><title>2026-06-26: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(469 316)" fill="#243e61"><title>2026-06-27: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(546 257)" fill="#243e61"><title>2026-06-28: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(536 267)" fill="#243e61"><title>2026-06-29: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(526 277)" fill="#243e61"><title>2026-06-30: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(516 287)" fill="#243e61"><title>2026-07-01: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(506 279)" fill="#3066cc"><title>2026-07-02: 5</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v21l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v21l-8 8z"/></g>
+<g transform="translate(496 299)" fill="#3066cc"><title>2026-07-03: 1</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v11l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v11l-8 8z"/></g>
+<g transform="translate(486 294)" fill="#4a97ff"><title>2026-07-04: 8</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v26l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v26l-8 8z"/></g>
+<g transform="translate(563 247)" fill="#3066cc"><title>2026-07-05: 2</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v14l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v14l-8 8z"/></g>
+<g transform="translate(553 252)" fill="#3066cc"><title>2026-07-06: 4</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v19l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v19l-8 8z"/></g>
+<g transform="translate(543 278)" fill="#243e61"><title>2026-07-07: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(533 288)" fill="#243e61"><title>2026-07-08: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(523 284)" fill="#3066cc"><title>2026-07-09: 3</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v17l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v17l-8 8z"/></g>
+<g transform="translate(513 308)" fill="#243e61"><title>2026-07-10: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(503 318)" fill="#243e61"><title>2026-07-11: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(580 259)" fill="#243e61"><title>2026-07-12: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(570 261)" fill="#3066cc"><title>2026-07-13: 1</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v11l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v11l-8 8z"/></g>
+<g transform="translate(560 265)" fill="#3066cc"><title>2026-07-14: 3</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v17l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v17l-8 8z"/></g>
+<g transform="translate(550 281)" fill="#3066cc"><title>2026-07-15: 1</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v11l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v11l-8 8z"/></g>
+<g transform="translate(540 299)" fill="#243e61"><title>2026-07-16: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(530 309)" fill="#243e61"><title>2026-07-17: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(520 319)" fill="#243e61"><title>2026-07-18: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(597 260)" fill="#243e61"><title>2026-07-19: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(587 270)" fill="#243e61"><title>2026-07-20: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(577 280)" fill="#243e61"><title>2026-07-21: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(567 290)" fill="#243e61"><title>2026-07-22: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(557 300)" fill="#243e61"><title>2026-07-23: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(547 310)" fill="#243e61"><title>2026-07-24: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(537 320)" fill="#243e61"><title>2026-07-25: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(614 261)" fill="#243e61"><title>2026-07-26: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(604 271)" fill="#243e61"><title>2026-07-27: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(594 281)" fill="#243e61"><title>2026-07-28: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(584 291)" fill="#243e61"><title>2026-07-29: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(574 301)" fill="#243e61"><title>2026-07-30: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(564 311)" fill="#243e61"><title>2026-07-31: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(554 321)" fill="#243e61"><title>2026-08-01: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(631 262)" fill="#243e61"><title>2026-08-02: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(621 272)" fill="#243e61"><title>2026-08-03: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(611 282)" fill="#243e61"><title>2026-08-04: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(601 292)" fill="#243e61"><title>2026-08-05: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(591 302)" fill="#243e61"><title>2026-08-06: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(581 312)" fill="#243e61"><title>2026-08-07: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(571 322)" fill="#243e61"><title>2026-08-08: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(648 263)" fill="#243e61"><title>2026-08-09: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(638 273)" fill="#243e61"><title>2026-08-10: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(628 275)" fill="#3066cc"><title>2026-08-11: 1</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v11l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v11l-8 8z"/></g>
+<g transform="translate(618 293)" fill="#243e61"><title>2026-08-12: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(608 303)" fill="#243e61"><title>2026-08-13: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(598 313)" fill="#243e61"><title>2026-08-14: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(588 323)" fill="#243e61"><title>2026-08-15: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(665 264)" fill="#243e61"><title>2026-08-16: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(655 274)" fill="#243e61"><title>2026-08-17: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(645 284)" fill="#243e61"><title>2026-08-18: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(635 294)" fill="#243e61"><title>2026-08-19: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(625 304)" fill="#243e61"><title>2026-08-20: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(615 314)" fill="#243e61"><title>2026-08-21: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(605 324)" fill="#243e61"><title>2026-08-22: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(682 265)" fill="#243e61"><title>2026-08-23: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(672 275)" fill="#243e61"><title>2026-08-24: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(662 285)" fill="#243e61"><title>2026-08-25: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(652 284)" fill="#3066cc"><title>2026-08-26: 2</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v14l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v14l-8 8z"/></g>
+<g transform="translate(642 305)" fill="#243e61"><title>2026-08-27: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(632 315)" fill="#243e61"><title>2026-08-28: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(622 325)" fill="#243e61"><title>2026-08-29: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(699 266)" fill="#243e61"><title>2026-08-30: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(689 276)" fill="#243e61"><title>2026-08-31: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(679 286)" fill="#243e61"><title>2026-09-01: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(669 296)" fill="#243e61"><title>2026-09-02: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(659 306)" fill="#243e61"><title>2026-09-03: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(649 316)" fill="#243e61"><title>2026-09-04: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(639 326)" fill="#243e61"><title>2026-09-05: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(716 267)" fill="#243e61"><title>2026-09-06: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(706 277)" fill="#243e61"><title>2026-09-07: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(696 287)" fill="#243e61"><title>2026-09-08: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(686 297)" fill="#243e61"><title>2026-09-09: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(676 307)" fill="#243e61"><title>2026-09-10: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(666 317)" fill="#243e61"><title>2026-09-11: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(656 327)" fill="#243e61"><title>2026-09-12: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(733 268)" fill="#243e61"><title>2026-09-13: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(723 278)" fill="#243e61"><title>2026-09-14: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(713 288)" fill="#243e61"><title>2026-09-15: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(703 298)" fill="#243e61"><title>2026-09-16: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(693 308)" fill="#243e61"><title>2026-09-17: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(683 318)" fill="#243e61"><title>2026-09-18: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(673 328)" fill="#243e61"><title>2026-09-19: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(750 269)" fill="#243e61"><title>2026-09-20: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(740 279)" fill="#243e61"><title>2026-09-21: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(730 289)" fill="#243e61"><title>2026-09-22: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(720 299)" fill="#243e61"><title>2026-09-23: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(710 309)" fill="#243e61"><title>2026-09-24: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(700 319)" fill="#243e61"><title>2026-09-25: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(690 329)" fill="#243e61"><title>2026-09-26: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(767 270)" fill="#243e61"><title>2026-09-27: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(757 280)" fill="#243e61"><title>2026-09-28: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(747 290)" fill="#243e61"><title>2026-09-29: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(737 300)" fill="#243e61"><title>2026-09-30: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(727 310)" fill="#243e61"><title>2026-10-01: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(717 320)" fill="#243e61"><title>2026-10-02: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(707 330)" fill="#243e61"><title>2026-10-03: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(784 271)" fill="#243e61"><title>2026-10-04: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(774 281)" fill="#243e61"><title>2026-10-05: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(764 291)" fill="#243e61"><title>2026-10-06: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(754 301)" fill="#243e61"><title>2026-10-07: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(744 311)" fill="#243e61"><title>2026-10-08: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(734 321)" fill="#243e61"><title>2026-10-09: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(724 331)" fill="#243e61"><title>2026-10-10: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(801 272)" fill="#243e61"><title>2026-10-11: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(791 282)" fill="#243e61"><title>2026-10-12: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(781 292)" fill="#243e61"><title>2026-10-13: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(771 302)" fill="#243e61"><title>2026-10-14: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(761 312)" fill="#243e61"><title>2026-10-15: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(751 322)" fill="#243e61"><title>2026-10-16: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(741 332)" fill="#243e61"><title>2026-10-17: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(818 273)" fill="#243e61"><title>2026-10-18: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(808 283)" fill="#243e61"><title>2026-10-19: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(798 293)" fill="#243e61"><title>2026-10-20: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(788 303)" fill="#243e61"><title>2026-10-21: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(778 313)" fill="#243e61"><title>2026-10-22: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(768 323)" fill="#243e61"><title>2026-10-23: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(758 333)" fill="#243e61"><title>2026-10-24: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(835 274)" fill="#243e61"><title>2026-10-25: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(825 284)" fill="#243e61"><title>2026-10-26: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(815 294)" fill="#243e61"><title>2026-10-27: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(805 304)" fill="#243e61"><title>2026-10-28: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(795 314)" fill="#243e61"><title>2026-10-29: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(785 324)" fill="#243e61"><title>2026-10-30: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(775 334)" fill="#243e61"><title>2026-10-31: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(852 275)" fill="#243e61"><title>2026-11-01: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(842 285)" fill="#243e61"><title>2026-11-02: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(832 295)" fill="#243e61"><title>2026-11-03: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(822 305)" fill="#243e61"><title>2026-11-04: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(812 315)" fill="#243e61"><title>2026-11-05: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(802 325)" fill="#243e61"><title>2026-11-06: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(792 335)" fill="#243e61"><title>2026-11-07: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(869 276)" fill="#243e61"><title>2026-11-08: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(859 286)" fill="#243e61"><title>2026-11-09: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(849 296)" fill="#243e61"><title>2026-11-10: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(839 306)" fill="#243e61"><title>2026-11-11: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(829 305)" fill="#3066cc"><title>2026-11-12: 2</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v14l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v14l-8 8z"/></g>
+<g transform="translate(819 318)" fill="#3066cc"><title>2026-11-13: 1</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v11l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v11l-8 8z"/></g>
+<g transform="translate(809 336)" fill="#243e61"><title>2026-11-14: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(886 269)" fill="#3066cc"><title>2026-11-15: 1</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v11l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v11l-8 8z"/></g>
+<g transform="translate(876 287)" fill="#243e61"><title>2026-11-16: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(866 213)" fill="#8affdf"><title>2026-11-17: 111</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v87l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v87l-8 8z"/></g>
+<g transform="translate(856 291)" fill="#3066cc"><title>2026-11-18: 4</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v19l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v19l-8 8z"/></g>
+<g transform="translate(846 296)" fill="#4a97ff"><title>2026-11-19: 7</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v24l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v24l-8 8z"/></g>
+<g transform="translate(836 316)" fill="#3066cc"><title>2026-11-20: 2</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v14l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v14l-8 8z"/></g>
+<g transform="translate(826 329)" fill="#3066cc"><title>2026-11-21: 1</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v11l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v11l-8 8z"/></g>
+<g transform="translate(903 270)" fill="#3066cc"><title>2026-11-22: 1</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v11l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v11l-8 8z"/></g>
+<g transform="translate(893 288)" fill="#243e61"><title>2026-11-23: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(883 287)" fill="#3066cc"><title>2026-11-24: 2</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v14l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v14l-8 8z"/></g>
+<g transform="translate(873 297)" fill="#3066cc"><title>2026-11-25: 2</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v14l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v14l-8 8z"/></g>
+<g transform="translate(863 307)" fill="#3066cc"><title>2026-11-26: 2</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v14l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v14l-8 8z"/></g>
+<g transform="translate(853 320)" fill="#3066cc"><title>2026-11-27: 1</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v11l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v11l-8 8z"/></g>
+<g transform="translate(843 338)" fill="#243e61"><title>2026-11-28: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(920 271)" fill="#3066cc"><title>2026-11-29: 1</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v11l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v11l-8 8z"/></g>
+<g transform="translate(910 278)" fill="#3066cc"><title>2026-11-30: 2</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v14l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v14l-8 8z"/></g>
+<g transform="translate(900 288)" fill="#3066cc"><title>2026-12-01: 2</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v14l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v14l-8 8z"/></g>
+<g transform="translate(890 298)" fill="#3066cc"><title>2026-12-02: 2</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v14l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v14l-8 8z"/></g>
+<g transform="translate(880 311)" fill="#3066cc"><title>2026-12-03: 1</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v11l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v11l-8 8z"/></g>
+<g transform="translate(870 318)" fill="#3066cc"><title>2026-12-04: 2</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v14l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v14l-8 8z"/></g>
+<g transform="translate(860 339)" fill="#243e61"><title>2026-12-05: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(937 269)" fill="#3066cc"><title>2026-12-06: 2</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v14l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v14l-8 8z"/></g>
+<g transform="translate(927 290)" fill="#243e61"><title>2026-12-07: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(917 289)" fill="#3066cc"><title>2026-12-08: 2</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v14l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v14l-8 8z"/></g>
+<g transform="translate(907 299)" fill="#3066cc"><title>2026-12-09: 2</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v14l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v14l-8 8z"/></g>
+<g transform="translate(897 309)" fill="#3066cc"><title>2026-12-10: 2</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v14l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v14l-8 8z"/></g>
+<g transform="translate(887 330)" fill="#243e61"><title>2026-12-11: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(877 340)" fill="#243e61"><title>2026-12-12: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(954 281)" fill="#243e61"><title>2026-12-13: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(944 291)" fill="#243e61"><title>2026-12-14: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(934 287)" fill="#3066cc"><title>2026-12-15: 3</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v17l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v17l-8 8z"/></g>
+<g transform="translate(924 311)" fill="#243e61"><title>2026-12-16: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(914 321)" fill="#243e61"><title>2026-12-17: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(904 331)" fill="#243e61"><title>2026-12-18: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(894 312)" fill="#4a97ff"><title>2026-12-19: 13</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v32l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v32l-8 8z"/></g>
+<g transform="translate(971 261)" fill="#4a97ff"><title>2026-12-20: 7</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v24l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v24l-8 8z"/></g>
+<g transform="translate(961 292)" fill="#243e61"><title>2026-12-21: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(951 294)" fill="#3066cc"><title>2026-12-22: 1</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v11l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v11l-8 8z"/></g>
+<g transform="translate(941 304)" fill="#3066cc"><title>2026-12-23: 1</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v11l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v11l-8 8z"/></g>
+<g transform="translate(931 322)" fill="#243e61"><title>2026-12-24: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(921 332)" fill="#243e61"><title>2026-12-25: 0</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v3l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v3l-8 8z"/></g>
+<g transform="translate(911 300)" fill="#27d5d7"><title>2026-12-26: 28</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v45l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v45l-8 8z"/></g>
+<g transform="translate(988 267)" fill="#3066cc"><title>2026-12-27: 4</title><path d="M0 0l15 1 -8 8 -15 -1z"/><path opacity=".55" d="M-8 8l15 1v19l-15 -1z"/><path opacity=".32" d="M7 9l8 -8v19l-8 8z"/></g>
+<text x="36" y="414" font-size="20" fill="#ffffff" text-anchor="start">By month</text>
+<rect x="36.0" y="567.0" width="26.3" height="1.0" rx="3" fill="#60e3d9"/>
+<text x="49" y="559" font-size="15" fill="#bdd6f3" text-anchor="middle">0</text>
+<text x="49" y="593" font-size="16" fill="#bdd6f3" text-anchor="middle">Jan</text>
+<rect x="71.5" y="560.6" width="26.3" height="7.4" rx="3" fill="#60e3d9"/>
+<text x="85" y="553" font-size="15" fill="#bdd6f3" text-anchor="middle">10</text>
+<text x="85" y="593" font-size="16" fill="#bdd6f3" text-anchor="middle">Feb</text>
+<rect x="107.0" y="552.4" width="26.3" height="15.6" rx="3" fill="#60e3d9"/>
+<text x="120" y="544" font-size="15" fill="#bdd6f3" text-anchor="middle">21</text>
+<text x="120" y="593" font-size="16" fill="#bdd6f3" text-anchor="middle">Mar</text>
+<rect x="142.5" y="530.9" width="26.3" height="37.1" rx="3" fill="#60e3d9"/>
+<text x="156" y="523" font-size="15" fill="#bdd6f3" text-anchor="middle">50</text>
+<text x="156" y="593" font-size="16" fill="#bdd6f3" text-anchor="middle">Apr</text>
+<rect x="178.0" y="547.9" width="26.3" height="20.1" rx="3" fill="#60e3d9"/>
+<text x="191" y="540" font-size="15" fill="#bdd6f3" text-anchor="middle">27</text>
+<text x="191" y="593" font-size="16" fill="#bdd6f3" text-anchor="middle">May</text>
+<rect x="213.5" y="567.0" width="26.3" height="1.0" rx="3" fill="#60e3d9"/>
+<text x="227" y="559" font-size="15" fill="#bdd6f3" text-anchor="middle">1</text>
+<text x="227" y="593" font-size="16" fill="#bdd6f3" text-anchor="middle">Jun</text>
+<rect x="249.0" y="547.2" width="26.3" height="20.8" rx="3" fill="#60e3d9"/>
+<text x="262" y="539" font-size="15" fill="#bdd6f3" text-anchor="middle">28</text>
+<text x="262" y="593" font-size="16" fill="#bdd6f3" text-anchor="middle">Jul</text>
+<rect x="284.5" y="565.8" width="26.3" height="2.2" rx="3" fill="#60e3d9"/>
+<text x="298" y="558" font-size="15" fill="#bdd6f3" text-anchor="middle">3</text>
+<text x="298" y="593" font-size="16" fill="#bdd6f3" text-anchor="middle">Aug</text>
+<rect x="320.0" y="567.0" width="26.3" height="1.0" rx="3" fill="#60e3d9"/>
+<text x="333" y="559" font-size="15" fill="#bdd6f3" text-anchor="middle">0</text>
+<text x="333" y="593" font-size="16" fill="#bdd6f3" text-anchor="middle">Sep</text>
+<rect x="355.5" y="567.0" width="26.3" height="1.0" rx="3" fill="#60e3d9"/>
+<text x="369" y="559" font-size="15" fill="#bdd6f3" text-anchor="middle">0</text>
+<text x="369" y="593" font-size="16" fill="#bdd6f3" text-anchor="middle">Oct</text>
+<rect x="391.0" y="464.0" width="26.3" height="104.0" rx="3" fill="#60e3d9"/>
+<text x="404" y="456" font-size="15" fill="#bdd6f3" text-anchor="middle">140</text>
+<text x="404" y="593" font-size="16" fill="#bdd6f3" text-anchor="middle">Nov</text>
+<rect x="426.5" y="514.5" width="26.3" height="53.5" rx="3" fill="#60e3d9"/>
+<text x="440" y="507" font-size="15" fill="#bdd6f3" text-anchor="middle">72</text>
+<text x="440" y="593" font-size="16" fill="#bdd6f3" text-anchor="middle">Dec</text>
+<text x="484" y="414" font-size="20" fill="#ffffff" text-anchor="start">By weekday</text>
+<rect x="484.0" y="560.7" width="28.3" height="7.3" rx="3" fill="#639dff"/>
+<text x="498" y="553" font-size="15" fill="#bdd6f3" text-anchor="middle">9</text>
+<text x="498" y="593" font-size="16" fill="#bdd6f3" text-anchor="middle">M</text>
+<rect x="522.3" y="464.0" width="28.3" height="104.0" rx="3" fill="#639dff"/>
+<text x="536" y="456" font-size="15" fill="#bdd6f3" text-anchor="middle">129</text>
+<text x="536" y="593" font-size="16" fill="#bdd6f3" text-anchor="middle">T</text>
+<rect x="560.6" y="551.9" width="28.3" height="16.1" rx="3" fill="#639dff"/>
+<text x="575" y="544" font-size="15" fill="#bdd6f3" text-anchor="middle">20</text>
+<text x="575" y="593" font-size="16" fill="#bdd6f3" text-anchor="middle">W</text>
+<rect x="598.9" y="510.8" width="28.3" height="57.2" rx="3" fill="#639dff"/>
+<text x="613" y="503" font-size="15" fill="#bdd6f3" text-anchor="middle">71</text>
+<text x="613" y="593" font-size="16" fill="#bdd6f3" text-anchor="middle">T</text>
+<rect x="637.1" y="532.5" width="28.3" height="35.5" rx="3" fill="#639dff"/>
+<text x="651" y="525" font-size="15" fill="#bdd6f3" text-anchor="middle">44</text>
+<text x="651" y="593" font-size="16" fill="#bdd6f3" text-anchor="middle">F</text>
+<rect x="675.4" y="520.4" width="28.3" height="47.6" rx="3" fill="#639dff"/>
+<text x="690" y="512" font-size="15" fill="#bdd6f3" text-anchor="middle">59</text>
+<text x="690" y="593" font-size="16" fill="#bdd6f3" text-anchor="middle">S</text>
+<rect x="713.7" y="551.9" width="28.3" height="16.1" rx="3" fill="#639dff"/>
+<text x="728" y="544" font-size="15" fill="#bdd6f3" text-anchor="middle">20</text>
+<text x="728" y="593" font-size="16" fill="#bdd6f3" text-anchor="middle">S</text>
+<text x="774" y="414" font-size="20" fill="#ffffff" text-anchor="start">Public repos by month</text>
+<rect x="774.0" y="478.2" width="34.0" height="89.8" rx="3" fill="#b19aff"/>
+<text x="791" y="470" font-size="15" fill="#bdd6f3" text-anchor="middle">19</text>
+<text x="791" y="593" font-size="16" fill="#bdd6f3" text-anchor="middle">Jul</text>
+<rect x="820.0" y="478.2" width="34.0" height="89.8" rx="3" fill="#b19aff"/>
+<text x="837" y="470" font-size="15" fill="#bdd6f3" text-anchor="middle">19</text>
+<text x="837" y="593" font-size="16" fill="#bdd6f3" text-anchor="middle">Aug</text>
+<rect x="866.0" y="478.2" width="34.0" height="89.8" rx="3" fill="#b19aff"/>
+<text x="883" y="470" font-size="15" fill="#bdd6f3" text-anchor="middle">19</text>
+<text x="883" y="593" font-size="16" fill="#bdd6f3" text-anchor="middle">Sep</text>
+<rect x="912.0" y="478.2" width="34.0" height="89.8" rx="3" fill="#b19aff"/>
+<text x="929" y="470" font-size="15" fill="#bdd6f3" text-anchor="middle">19</text>
+<text x="929" y="593" font-size="16" fill="#bdd6f3" text-anchor="middle">Oct</text>
+<rect x="958.0" y="473.5" width="34.0" height="94.5" rx="3" fill="#b19aff"/>
+<text x="975" y="465" font-size="15" fill="#bdd6f3" text-anchor="middle">20</text>
+<text x="975" y="593" font-size="16" fill="#bdd6f3" text-anchor="middle">Nov</text>
+<rect x="1004.0" y="464.0" width="34.0" height="104.0" rx="3" fill="#b19aff"/>
+<text x="1021" y="456" font-size="15" fill="#bdd6f3" text-anchor="middle">22</text>
+<text x="1021" y="593" font-size="16" fill="#bdd6f3" text-anchor="middle">Dec</text>
+<text x="36" y="631" font-size="17" fill="#bdd6f3" text-anchor="start">Monthly totals include the current partial month. Repository history uses today&#x27;s public projects.</text>
+</g></svg>

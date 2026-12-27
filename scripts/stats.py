@@ -20,6 +20,9 @@ def render(repos):
     parts = [
         '<svg xmlns="http://www.w3.org/2000/svg" width="900" height="290" viewBox="0 0 900 290">',
         '<title>Public repositories excluding forks</title>',
+        '<style>@media(prefers-color-scheme:light){rect:first-of-type[rx="18"],rect[rx="20"]{fill:#e9f3ff}'
+        'text{fill:#102f52}rect[fill="#61e6de"],rect[fill="#60e3d9"]{fill:#118886}'
+        'rect[fill="#294362"]{fill:#cbdff7}}</style>',
         '<rect width="900" height="290" rx="18" fill="#0b1b32"/>',
         '<g font-family="DejaVu Sans,Arial,sans-serif" fill="#f2f7ff">',
     ]
@@ -44,5 +47,13 @@ if __name__ == "__main__":
         "gh", "api", "--paginate", "--slurp",
         "users/akramlatif/repos?type=owner&per_page=100",
     ])
-    card = render([repo for page in json.loads(pages) for repo in page])
+    from activity import publish
+    from gallery import update
+
+    repos = [repo for page in json.loads(pages) for repo in page]
+    card = render(repos)
+    readme = Path("README.md")
+    updated = update(readme.read_text(encoding="utf-8"), repos)
+    publish(repos)
+    readme.write_bytes(updated.encode())
     Path("assets/stats.svg").write_bytes(card.encode())

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="78" viewBox="0 0 1120 78">
+<title>Blue and violet waves</title>
+<defs>
+<linearGradient id="g"><stop stop-color="#1789ec"/><stop offset=".46" stop-color="#11c8c0"/><stop offset="1" stop-color="#965fff"/></linearGradient>
+<path id="wave" d="M-1120 39q140 -56 280 0t280 0t280 0t280 0t280 0t280 0t280 0t280 0t280 0t280 0"/>
+<style>@media(prefers-reduced-motion:no-preference){g{animation:flow 18s linear infinite}}@keyframes flow{to{transform:translateX(560px)}}</style>
+</defs>
+<g stroke="url(#g)" stroke-width="3" fill="none">
+<use href="#wave"/><use href="#wave" x="-38" opacity=".7"/><use href="#wave" x="-76" opacity=".4"/><use href="#wave" x="-114" opacity=".2"/>
+</g></svg>
