@@ -16,17 +16,17 @@ I study at the **National University of Technology (NUTECH) in Islamabad, Pakist
 **Most starred** · [GhostTrackerPro](https://github.com/akramlatif/GhostTrackerPro) (9 stars) · [Cyber-Lab](https://github.com/akramlatif/Cyber-Lab) (8 stars) · [Online-Quiz-System](https://github.com/akramlatif/Online-Quiz-System) (8 stars)
 <!-- /gallery -->
 
-**Interactive demo** ? [Compare five pathfinding algorithms](https://ai-pathfinding-visualizer-seven.vercel.app/) ? [Source](https://github.com/akramlatif/ai_pathfinding_visualizer)
+**Interactive demo** · [Compare five pathfinding algorithms](https://ai-pathfinding-visualizer-seven.vercel.app/) · [Source](https://github.com/akramlatif/ai_pathfinding_visualizer)
 
 <details>
 <summary>Education, hackathons and current work</summary>
 
-- **NUTECH, Islamabad** ? My coursework includes computer organization and x86 assembly.
-- **AWS ? IEEE HACKDAY, December 2026** ? I built ProofLearn to help teachers check whether students can explain their submissions.
-- **Currently building** ? I'm exploring how users can review a local assistant's proposed actions in NOVA.
-- **Currently learning** ? I practice alert investigation in Splunk, packet analysis with Wireshark and malware analysis in isolated virtual machines.
+- **NUTECH, Islamabad** — My coursework includes computer organization and x86 assembly.
+- **AWS × IEEE HACKDAY, December 2026** — I built ProofLearn to help teachers check whether students can explain their submissions.
+- **Currently building** — I'm exploring how users can review a local assistant's proposed actions in NOVA.
+- **Currently learning** — I practice alert investigation in Splunk, packet analysis with Wireshark and malware analysis in isolated virtual machines.
 
-[Browse all projects](https://github.com/akramlatif?tab=repositories) ? [Portfolio source](https://github.com/akramlatif/Portfolio-Website-main)
+[Browse all projects](https://github.com/akramlatif?tab=repositories) · [Portfolio source](https://github.com/akramlatif/Portfolio-Website-main)
 
 </details>
 
@@ -34,9 +34,9 @@ I study at the **National University of Technology (NUTECH) in Islamabad, Pakist
 
 <img src="assets/icons/python.svg" width="39" height="39" alt="python" title="python"> <img src="assets/icons/javascript.svg" width="39" height="39" alt="javascript" title="javascript"> <img src="assets/icons/typescript.svg" width="39" height="39" alt="typescript" title="typescript"> <img src="assets/icons/c.svg" width="39" height="39" alt="c" title="c"> <img src="assets/icons/react.svg" width="39" height="39" alt="react" title="react"> <img src="assets/icons/nextjs.svg" width="39" height="39" alt="nextjs" title="nextjs"> <img src="assets/icons/nodejs.svg" width="39" height="39" alt="nodejs" title="nodejs"> <img src="assets/icons/tailwindcss.svg" width="39" height="39" alt="tailwindcss" title="tailwindcss"> <img src="assets/icons/docker.svg" width="39" height="39" alt="docker" title="docker"> <img src="assets/icons/git.svg" width="39" height="39" alt="git" title="git"> <img src="assets/icons/linux.svg" width="39" height="39" alt="linux" title="linux"> <img src="assets/icons/streamlit.svg" width="39" height="39" alt="streamlit" title="streamlit">
 
-- **Languages** ? Python, TypeScript, JavaScript, C and x86 assembly (MASM)
-- **Applications** ? React, Next.js, Node.js, Flask, Streamlit and Tailwind CSS
-- **Security and infrastructure** ? Splunk, Wireshark, Kali Linux, OpenVAS, VMware and Docker
+- **Languages** — Python, TypeScript, JavaScript, C and x86 assembly (MASM)
+- **Applications** — React, Next.js, Node.js, Flask, Streamlit and Tailwind CSS
+- **Security and infrastructure** — Splunk, Wireshark, Kali Linux, OpenVAS, VMware and Docker
 
 ## Public work on GitHub
 

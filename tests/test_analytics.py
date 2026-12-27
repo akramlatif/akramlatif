@@ -34,6 +34,11 @@ class AnalyticsTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             update("no gallery markers", repos)
 
+    def test_readme_separators(self):
+        text = Path("README.md").read_text(encoding="utf-8")
+        self.assertNotIn(" ? ", text)
+        self.assertNotIn("\ufffd", text)
+
     def test_all_graphics(self):
         for path in Path("assets").rglob("*.svg"):
             ET.parse(path)
