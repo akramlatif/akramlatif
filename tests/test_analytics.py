@@ -34,6 +34,15 @@ class AnalyticsTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             update("no gallery markers", repos)
 
+    def test_gallery_uses_uniform_previews(self):
+        import struct
+        text = Path("README.md").read_text(encoding="utf-8")
+        for _, _, name, _ in PROJECTS:
+            path = Path(f"assets/previews/{name}.png")
+            self.assertEqual(struct.unpack(">II", path.read_bytes()[16:24]), (900, 600))
+            self.assertIn(f'src="{path.as_posix()}" width="100%"', text)
+        self.assertEqual(text.count('<td width="50%" valign="top">'), len(PROJECTS))
+
     def test_readme_separators(self):
         text = Path("README.md").read_text(encoding="utf-8")
         self.assertNotIn(" ? ", text)

@@ -1,5 +1,6 @@
 """Update the public project gallery between explicit Markdown markers."""
 from datetime import date
+from html import escape
 from urllib.parse import quote
 
 PROJECTS = [
@@ -20,10 +21,11 @@ def card(repo, title, image, description):
     stamp = date.fromisoformat(repo["pushed_at"][:10]).strftime("%b %Y")
     forks = str(repo["forks_count"]) + (" fork" if repo["forks_count"] == 1 else " forks")
     status = "Archived" if repo["archived"] else f"Updated {stamp}"
-    return (f'**{link(repo, title)}**<br><br>'
-            f'{link(repo, f"![{title} preview](assets/{image}.png)")}<br><br>'
-            f'{description}<br><br>'
-            f'`{repo["language"] or "Code"}` · {repo["stargazers_count"]} ★ · '
+    url = 'https://github.com/akramlatif/' + quote(repo["name"])
+    return (f'<a href="{url}"><img src="assets/previews/{image}.png" width="100%" '
+            f'alt="{escape(title)} preview"><br><strong>{escape(title)}</strong></a><br><br>'
+            f'{escape(description)}<br><br>'
+            f'<code>{escape(repo["language"] or "Code")}</code> &middot; {repo["stargazers_count"]} &#9733; &middot; '
             f'{forks}<br>{status}')
 
 
@@ -31,8 +33,11 @@ def update(source, repos):
     owned = {r["name"]: r for r in repos if not r["private"] and not r["fork"]}
     cards = [card(owned[name], *args) if name in owned else "Project unavailable"
              for name, *args in PROJECTS]
-    rows = ["| AI & education | Security |", "| --- | --- |"]
-    rows.extend(f"| {a} | {b} |" for a, b in zip(cards[::2], cards[1::2]))
+    rows = ['<table>', '<tr><th width="50%">AI &amp; education</th><th width="50%">Security</th></tr>']
+    for left, right in zip(cards[::2], cards[1::2]):
+        rows.extend(['<tr>', f'<td width="50%" valign="top">{left}</td>',
+                     f'<td width="50%" valign="top">{right}</td>', '</tr>'])
+    rows.append('</table>')
     top = sorted(owned.values(), key=lambda r: (-r["stargazers_count"], r["name"]))[:3]
     leaders = [link(r, r["name"]) + f' ({r["stargazers_count"]} stars)' for r in top]
     rows.extend(["", "**Most starred** · " + " · ".join(leaders)])
