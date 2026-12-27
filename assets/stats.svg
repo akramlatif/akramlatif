@@ -10,9 +10,9 @@
 <text x="622" y="99" font-size="23" fill="#bcd6fa">Forks</text>
 <path d="M38 124H862" stroke="#32517b"/>
 <text x="38" y="168" font-size="23">Python</text>
-<text x="423" y="168" text-anchor="end" font-size="23">10</text>
+<text x="423" y="168" text-anchor="end" font-size="23">11</text>
 <rect x="38" y="181" width="385" height="7" rx="3" fill="#294362"/>
-<rect x="38" y="181" width="175.00" height="7" rx="3" fill="#61e6de"/>
+<rect x="38" y="181" width="192.50" height="7" rx="3" fill="#61e6de"/>
 <text x="473" y="168" font-size="23">TypeScript</text>
 <text x="858" y="168" text-anchor="end" font-size="23">7</text>
 <rect x="473" y="181" width="385" height="7" rx="3" fill="#294362"/>
