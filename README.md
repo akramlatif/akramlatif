@@ -11,19 +11,19 @@ I study at the **National University of Technology (NUTECH) in Islamabad, Pakist
 <tr><th width="50%">AI &amp; education</th><th width="50%">Security</th></tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/akramlatif/ProofLearnAI"><img src="assets/previews/prooflearn.png" width="100%" alt="ProofLearn preview"><br><strong>ProofLearn</strong></a><br><br>Personalized viva questions based on student submissions.<br><br><code>TypeScript</code> &middot; 6 &#9733; &middot; 1 fork<br>Updated Dec 2026</td>
-<td width="50%" valign="top"><a href="https://github.com/akramlatif/AI_Network_Guardian"><img src="assets/previews/guardian.png" width="100%" alt="Network Guardian preview"><br><strong>Network Guardian</strong></a><br><br>Investigate rate alerts in one-second traffic samples.<br><br><code>Python</code> &middot; 6 &#9733; &middot; 0 forks<br>Updated Dec 2026</td>
+<td width="50%" valign="top"><a href="https://github.com/akramlatif/AI_Network_Guardian"><img src="assets/previews/guardian.png" width="100%" alt="Network Guardian preview"><br><strong>Network Guardian</strong></a><br><br>Investigate rate alerts in one-second traffic samples.<br><br><code>Python</code> &middot; 7 &#9733; &middot; 0 forks<br>Updated Dec 2026</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/akramlatif/NOVA"><img src="assets/previews/nova.png" width="100%" alt="NOVA preview"><br><strong>NOVA</strong></a><br><br>A local Windows assistant with permission checks.<br><br><code>Python</code> &middot; 2 &#9733; &middot; 0 forks<br>Updated Dec 2026</td>
+<td width="50%" valign="top"><a href="https://github.com/akramlatif/NOVA"><img src="assets/previews/nova.png" width="100%" alt="NOVA preview"><br><strong>NOVA</strong></a><br><br>A local Windows assistant with permission checks.<br><br><code>Python</code> &middot; 4 &#9733; &middot; 0 forks<br>Updated Dec 2026</td>
 <td width="50%" valign="top"><a href="https://github.com/akramlatif/AI-Driven-WiFi-Security-Analyzer"><img src="assets/previews/wifi.png" width="100%" alt="WiFi Analyzer preview"><br><strong>WiFi Analyzer</strong></a><br><br>Review WiFi security findings in a local dashboard.<br><br><code>Python</code> &middot; 7 &#9733; &middot; 2 forks<br>Updated Dec 2026</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/akramlatif/ai-smart-study-system"><img src="assets/previews/study.png" width="100%" alt="SmartStudy AI preview"><br><strong>SmartStudy AI</strong></a><br><br>Turn notes and PDFs into quizzes and explanations.<br><br><code>Python</code> &middot; 7 &#9733; &middot; 0 forks<br>Updated Dec 2026</td>
+<td width="50%" valign="top"><a href="https://github.com/akramlatif/ai-smart-study-system"><img src="assets/previews/study.png" width="100%" alt="SmartStudy AI preview"><br><strong>SmartStudy AI</strong></a><br><br>Turn notes and PDFs into quizzes and explanations.<br><br><code>Python</code> &middot; 8 &#9733; &middot; 0 forks<br>Updated Dec 2026</td>
 <td width="50%" valign="top"><a href="https://github.com/akramlatif/AI-Driven-BTIS-Design"><img src="assets/previews/btis.png" width="100%" alt="Behavioral Threat Intelligence preview"><br><strong>Behavioral Threat Intelligence</strong></a><br><br>Explore unusual behavior in activity data.<br><br><code>TypeScript</code> &middot; 5 &#9733; &middot; 2 forks<br>Updated Dec 2026</td>
 </tr>
 </table>
 
-**Most starred** · [GhostTrackerPro](https://github.com/akramlatif/GhostTrackerPro) (9 stars) · [Cyber-Lab](https://github.com/akramlatif/Cyber-Lab) (8 stars) · [Online-Quiz-System](https://github.com/akramlatif/Online-Quiz-System) (8 stars)
+**Most starred** · [GhostTrackerPro](https://github.com/akramlatif/GhostTrackerPro) (10 stars) · [Online-Quiz-System](https://github.com/akramlatif/Online-Quiz-System) (9 stars) · [Cyber-Lab](https://github.com/akramlatif/Cyber-Lab) (8 stars)
 <!-- /gallery -->
 
 **Interactive demo** · [Compare five pathfinding algorithms](https://ai-pathfinding-visualizer-seven.vercel.app/) · [Source](https://github.com/akramlatif/ai_pathfinding_visualizer)
