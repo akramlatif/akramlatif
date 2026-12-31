@@ -3,9 +3,9 @@
 <style>@media(prefers-color-scheme:light){rect:first-of-type[rx="18"],rect[rx="20"]{fill:#e9f3ff}text{fill:#102f52}rect[fill="#61e6de"],rect[fill="#60e3d9"]{fill:#118886}rect[fill="#294362"]{fill:#cbdff7}}</style>
 <rect width="900" height="290" rx="18" fill="#0b1b32"/>
 <g font-family="DejaVu Sans,Arial,sans-serif" fill="#f2f7ff">
-<text x="38" y="65" font-size="44" font-weight="bold">22</text>
+<text x="38" y="65" font-size="44" font-weight="bold">23</text>
 <text x="38" y="99" font-size="23" fill="#bcd6fa">Repositories</text>
-<text x="330" y="65" font-size="44" font-weight="bold">134</text>
+<text x="330" y="65" font-size="44" font-weight="bold">136</text>
 <text x="330" y="99" font-size="23" fill="#bcd6fa">Stars</text>
 <text x="622" y="65" font-size="44" font-weight="bold">10</text>
 <text x="622" y="99" font-size="23" fill="#bcd6fa">Forks</text>
@@ -13,17 +13,17 @@
 <text x="38" y="168" font-size="23">Python</text>
 <text x="423" y="168" text-anchor="end" font-size="23">11</text>
 <rect x="38" y="181" width="385" height="7" rx="3" fill="#294362"/>
-<rect x="38" y="181" width="192.50" height="7" rx="3" fill="#61e6de"/>
+<rect x="38" y="181" width="184.13" height="7" rx="3" fill="#61e6de"/>
 <text x="473" y="168" font-size="23">TypeScript</text>
-<text x="858" y="168" text-anchor="end" font-size="23">7</text>
+<text x="858" y="168" text-anchor="end" font-size="23">8</text>
 <rect x="473" y="181" width="385" height="7" rx="3" fill="#294362"/>
-<rect x="473" y="181" width="122.50" height="7" rx="3" fill="#61e6de"/>
+<rect x="473" y="181" width="133.91" height="7" rx="3" fill="#61e6de"/>
 <text x="38" y="237" font-size="23">JavaScript</text>
 <text x="423" y="237" text-anchor="end" font-size="23">2</text>
 <rect x="38" y="250" width="385" height="7" rx="3" fill="#294362"/>
-<rect x="38" y="250" width="35.00" height="7" rx="3" fill="#61e6de"/>
+<rect x="38" y="250" width="33.48" height="7" rx="3" fill="#61e6de"/>
 <text x="473" y="237" font-size="23">HTML</text>
 <text x="858" y="237" text-anchor="end" font-size="23">1</text>
 <rect x="473" y="250" width="385" height="7" rx="3" fill="#294362"/>
-<rect x="473" y="250" width="17.50" height="7" rx="3" fill="#61e6de"/>
+<rect x="473" y="250" width="16.74" height="7" rx="3" fill="#61e6de"/>
 </g></svg>
