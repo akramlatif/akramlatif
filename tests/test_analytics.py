@@ -30,6 +30,8 @@ class AnalyticsTests(unittest.TestCase):
         self.assertEqual(result, update(result, repos))
         self.assertNotIn(repos[0]["name"], result)
         self.assertIn("1 fork<br>", result)
+        self.assertIn('srcset="assets/previews/nova.gif"', result)
+        self.assertIn('src="assets/previews/nova.png"', result)
         self.assertTrue(result.startswith("intro") and result.endswith("footer"))
         with self.assertRaises(ValueError):
             update("no gallery markers", repos)
@@ -37,6 +39,10 @@ class AnalyticsTests(unittest.TestCase):
     def test_gallery_uses_uniform_previews(self):
         import struct
         text = Path("README.md").read_text(encoding="utf-8")
+        gif = Path("assets/previews/nova.gif").read_bytes()
+        self.assertEqual(gif[:6], b"GIF89a")
+        self.assertEqual(struct.unpack("<HH", gif[6:10]), (900, 600))
+        self.assertIn('srcset="assets/previews/nova.gif"', text)
         for _, _, name, _ in PROJECTS:
             path = Path(f"assets/previews/{name}.png")
             self.assertEqual(struct.unpack(">II", path.read_bytes()[16:24]), (900, 600))

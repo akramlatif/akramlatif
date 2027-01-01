@@ -14,7 +14,7 @@ I study at the **National University of Technology (NUTECH) in Islamabad, Pakist
 <td width="50%" valign="top"><a href="https://github.com/akramlatif/AI_Network_Guardian"><img src="assets/previews/guardian.png" width="100%" alt="Network Guardian preview"><br><strong>Network Guardian</strong></a><br><br>Investigate rate alerts in one-second traffic samples.<br><br><code>Python</code> &middot; 7 &#9733; &middot; 0 forks<br>Updated Dec 2026</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/akramlatif/NOVA"><img src="assets/previews/nova.png" width="100%" alt="NOVA preview"><br><strong>NOVA</strong></a><br><br>A local Windows assistant with permission checks.<br><br><code>Python</code> &middot; 4 &#9733; &middot; 0 forks<br>Updated Jan 2027</td>
+<td width="50%" valign="top"><a href="https://github.com/akramlatif/NOVA"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="assets/previews/nova.gif"><img src="assets/previews/nova.png" width="100%" alt="NOVA preview"></picture><br><strong>NOVA</strong></a><br><br>A local Windows assistant with permission checks.<br><br><code>Python</code> &middot; 4 &#9733; &middot; 0 forks<br>Updated Jan 2027</td>
 <td width="50%" valign="top"><a href="https://github.com/akramlatif/AI-Driven-WiFi-Security-Analyzer"><img src="assets/previews/wifi.png" width="100%" alt="WiFi Analyzer preview"><br><strong>WiFi Analyzer</strong></a><br><br>Review WiFi security findings in a local dashboard.<br><br><code>Python</code> &middot; 7 &#9733; &middot; 2 forks<br>Updated Dec 2026</td>
 </tr>
 <tr>

@@ -22,8 +22,11 @@ def card(repo, title, image, description):
     forks = str(repo["forks_count"]) + (" fork" if repo["forks_count"] == 1 else " forks")
     status = "Archived" if repo["archived"] else f"Updated {stamp}"
     url = 'https://github.com/akramlatif/' + quote(repo["name"])
-    return (f'<a href="{url}"><img src="assets/previews/{image}.png" width="100%" '
-            f'alt="{escape(title)} preview"><br><strong>{escape(title)}</strong></a><br><br>'
+    preview = f'<img src="assets/previews/{image}.png" width="100%" alt="{escape(title)} preview">'
+    if image == "nova":
+        preview = ('<picture><source media="(prefers-reduced-motion: no-preference)" '
+                   f'srcset="assets/previews/nova.gif">{preview}</picture>')
+    return (f'<a href="{url}">{preview}<br><strong>{escape(title)}</strong></a><br><br>'
             f'{escape(description)}<br><br>'
             f'<code>{escape(repo["language"] or "Code")}</code> &middot; {repo["stargazers_count"]} &#9733; &middot; '
             f'{forks}<br>{status}')
